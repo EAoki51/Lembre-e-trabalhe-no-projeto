@@ -1,0 +1,21 @@
+data_entrega_final: "2026-12-18"
+dias_semana_ativos: [0, 1, 2, 3, 4] # Segunda (0) a Sexta (4)
+etapas:
+  - id: "etapa-01"
+    titulo: "Tratamento e Limpeza da Base de Dados"
+    descricao_base: "Tratar valores ausentes, normalizar variáveis e separar conjuntos de treino, validação e teste."
+    horas_estimadas: 10.0
+    horas_concluidas: 4.0
+    status: "em_andamento"
+  - id: "etapa-02"
+    titulo: "Modelagem e Calibração de Probabilidades"
+    descricao_base: "Treinar modelos base, aplicar calibração isotônica e calcular Brier Score e custo esperado."
+    horas_estimadas: 15.0
+    horas_concluidas: 0.0
+    status: "pendente"
+  - id: "etapa-03"
+    titulo: "Redação da Metodologia e Resultados (ABNT)"
+    descricao_base: "Redigir seções experimentais e formatar citações e referências conforme normas da Unesp."
+    horas_estimadas: 12.0
+    horas_concluidas: 0.0
+    status: "pendente"

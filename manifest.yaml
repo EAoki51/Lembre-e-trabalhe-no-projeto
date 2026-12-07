@@ -1,0 +1,20 @@
+name: tcc-daily-pacer
+version: 1.0.0
+description: Motor determinístico e assistido por IA para execução diária de cronograma de TCC.
+entrypoint: src/cli.py
+runtime: python>=3.10
+inputs:
+  - path: data/cronograma.yaml
+    format: yaml
+    required: true
+  - path: data/log_progresso.json
+    format: json
+    required: false
+outputs:
+  - type: notification
+    channels: [console, desktop, webhook]
+  - path: data/log_progresso.json
+    format: json
+validation:
+  test_runner: pytest
+  test_dir: tests/
