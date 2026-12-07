@@ -1,6 +1,6 @@
 # TCC Daily Pacer
 
-Motor determinístico e assistido por IA para execução diária de cronogramas de Trabalho de Conclusão de Curso (TCC). O sistema recalcula dinamicamente a carga horária diária necessária conforme o avanço real do aluno e gera micro-tarefas acionáveis enviadas via notificação.
+Lembrete assistido por IA para execução diária de cronogramas de projetos, como o Trabalho de Conclusão de Curso (TCC). O sistema recalcula dinamicamente a carga horária diária necessária conforme o avanço real do aluno e gera micro-tarefas acionáveis enviadas via notificação.
 
 ## Estrutura do Projeto
 
